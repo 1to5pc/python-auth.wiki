@@ -1,3 +1,5 @@
-#Welcome to the python-auth wiki!
+# Welcome to the python-auth wiki!
 
-## [Configuration Documentation](https://github.com/1to5pc/python-auth/wiki/Config-Documentation)
+## Contents:
+
+1. **[Configuration Documentation](https://github.com/1to5pc/python-auth/wiki/Config-Documentation)**
